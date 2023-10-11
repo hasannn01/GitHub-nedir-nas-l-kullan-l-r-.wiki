@@ -1,58 +1,13 @@
+GitHub, bir kod depolama ve sürüm kontrol platformudur. Kısaca şu şekilde açıklanabilir:
 
-GitHub Nedir?
+1. **Kod Depolama**: GitHub, yazılım geliştiricilerin kodlarını çevrimiçi olarak depolamalarına olanak tanır. Bu sayede kodlar her zaman erişilebilir ve güvende olur.
 
-Default (GPT-3.5)
+2. **Sürüm Kontrolü**: GitHub, bir proje üzerinde çalışırken farklı sürümleri (versiyonları) yönetmenizi sağlar. Bu, değişikliklerinizi takip etmenizi, eski sürümlere dönmenizi ve ekip üyeleriyle işbirliği yapmanızı kolaylaştırır.
 
-User
-Github nedir nasıl çalışır çok kısa şekilde açıkla 
+3. **İşbirliği**: Ekip üyeleri GitHub üzerinde projeleri paylaşabilir, değişiklikler yapabilir ve birlikte çalışabilir. "Pull Request" gibi özellikler, kod incelemeleri ve işbirliği süreçlerini iyileştirir.
 
-ChatGPT
-GitHub, yazılım geliştiricilerin kodlarını depolayabileceği ve işbirliği yapabileceği bir platformdur. Kullanıcılar, projelerini GitHub'a yüklerler, diğer geliştiricilerle paylaşırlar, geri bildirim alırlar ve projeleri üzerinde işbirliği yaparlar. Kod sürüm kontrolü sağlar, böylece değişiklikleri takip edebilir ve eski sürümlere geri dönebilirsiniz.
+4. **Proje Yönetimi**: GitHub, projelerinizi düzenlemek, görevleri izlemek ve proje tahtaları oluşturmak için araçlar sunar. Bu, geliştirme süreçlerini düzenli hale getirir.
 
+5. **Açık Kaynak Katkısı**: GitHub, açık kaynak yazılım dünyasının merkezi haline gelmiştir. Diğer projelere katkıda bulunabilir veya kendi açık kaynak projelerinizi paylaşabilirsiniz.
 
-
-
-User
-Github nedir nasıl kullanılır kısaca açıkla 
-
-ChatGPT
-GitHub, yazılım geliştiricilerin kod depolamak, işbirliği yapmak ve projelerini yönetmek için kullandığı bir web tabanlı platformdur. Kullanımı kısaca şu adımlarla açıklanabilir:
-
-Hesap Oluşturma: GitHub'a git ve bir hesap oluştur.
-
-Depo (Repository) Oluşturma: Yeni bir proje başlatmak için bir depo oluşturun. Bu depo, kodlarınızı ve projenizi içerecek bir depo olarak düşünülebilir.
-
-Kod Yükleme: Kodlarınızı bilgisayarınızdan GitHub'a yükleyin. Bu, "commit" ve "push" işlemleriyle yapılır.
-
-İşbirliği: Diğer geliştiricileri projenize davet edebilir veya açık kaynak projelerine katkıda bulunabilirsiniz.
-
-Kod İncelemesi: Diğer geliştiricilerin gönderdiği değişiklikleri inceleyebilir ve onaylayabilirsiniz.
-
-Sorun Takibi: Projenizdeki hataları, görevleri ve geliştirmeleri "issue" olarak ekleyip takip edebilirsiniz.
-
-Sürüm Kontrolü: GitHub, değişiklikleri ve sürümleri izlemenizi sağlar, böylece her zaman geçmiş sürümlere dönebilirsiniz.
-
-GitHub, kod geliştirme süreçlerini kolaylaştırmak ve işbirliği yapmayı desteklemek için güçlü bir araçtır.
-
-
-
-
-User
-Farklı açıkla 
-
-ChatGPT
-Tabii, daha ayrıntılı bir açıklama:
-
-GitHub, yazılım geliştiricilerin işbirliği yaparak yazılım projelerini yönetmelerini sağlayan bir platformdur. İşleyişi şu şekildedir:
-
-Depo Oluşturma: Projelerinizi saklamak için "depo"lar oluşturursunuz. Her depo, proje dosyalarınızın ve kodunuzun saklandığı bir sanal depo gibidir.
-
-Kod Paylaşımı: Depoya kodlarınızı yüklersiniz. Bu kodları değişiklikler yaparak veya yeni özellikler ekleyerek güncelleyebilirsiniz.
-
-İşbirliği: Diğer geliştiricileri projenize davet edebilir ve birlikte çalışabilirsiniz. İşbirliği yapmak için "çekme istekleri" oluşturabilirler.
-
-İzleme ve Sorun Takibi: Projedeki hataları, görevleri ve geliştirmeleri "issue" olarak ekleyip izleyebilirsiniz. Diğer geliştiricilerle bu konularda tartışabilirsiniz.
-
-Sürüm Kontrolü: GitHub, projenizin farklı sürümlerini yönetir. Her değişikliği takip eder ve isterseniz eski sürümlere geri dönebilirsiniz.
-
-GitHub, geliştiriciler arasında işbirliğini kolaylaştırmak ve kod yönetimini düzenlemek için güçlü bir araçtır. Ayrıca, açık kaynak projelere katkıda bulunma ve dünya genelinde diğer geliştiricilerle iletişim kurma fırsatı sunar.
+Kullanmak için, GitHub'a bir hesap oluşturun, kodlarınızı bir depoya yükleyin, değişiklikleri takip edin, işbirliği yapın ve projelerinizi yönetin.
